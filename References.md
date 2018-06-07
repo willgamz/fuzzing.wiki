@@ -1,4 +1,6 @@
+Tools
 
+AFL win32 port: https://github.com/ivanfratric/winafl
 
 http://www.vdiscover.org/
 
